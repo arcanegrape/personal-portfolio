@@ -1,4 +1,4 @@
-baseURL = 'https://www.alberto-escobar.com/'
+baseURL = 'https://alberto-escobar.com/'
 locale = 'en-us'
 title = 'My New Hugo Project'
 theme = 'terminal'
