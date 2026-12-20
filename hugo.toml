@@ -1,4 +1,25 @@
 baseURL = 'https://alberto-escobar.com/'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = 'Alberto Escobar'
 theme = 'terminal'
+
+[languages.en.params.logo]
+  logoText = '<ALBERTO ESCOBAR>'
+  logoHomeLink = '/'
+
+[params]
+  showMenuItems = 3          # how many show before collapsing into a "more" menu
+
+[languages.en.menu]
+  [[languages.en.menu.main]]
+    identifier = "text"
+    name = "Text"
+    url = "/posts/"
+  [[languages.en.menu.main]]
+    identifier = "work"
+    name = "Work"
+    url = "/work/"
+  [[languages.en.menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"

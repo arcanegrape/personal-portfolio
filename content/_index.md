@@ -8,23 +8,22 @@ description = "Personal website and cybersecurity portfolio"
 
 {{< figure src="/images/profile.jpg" alt="a picture of me" width="200" >}}
 
-IT/OT Systems Engineer | Cybersecurity | Computer Science
+IT/OT Systems Professional  | Cybersecurity | Computer Science
 
-I work at the intersection of industrial systems, cybersecurity, and software engineering.
-
-I'm interested in building secure systems, understanding how technology works at a lower level, and exploring the intersection of cybersecurity and engineering.
+I am a cyber physical systems security professional with experience in the manufacturing industry, passionate about problem solving and systems design.
 
 ## What I work on
 
 - Industrial cybersecurity and OT security
 - Network security and threat detection
-- Embedded systems and hardware hacking
-- Systems engineering and automation
+- Embedded systems and reverse engineering
+- Systems design and automation
 
-## Featured projects
+## Writeups
 
-My projects and technical writeups will be published here.
+Take a look of projects and technical writeups here.
 
-## About
+- How I made this website
 
-Computer Science student with experience in industrial IT/OT systems, infrastructure, and cybersecurity.
+
+
