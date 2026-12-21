@@ -4,17 +4,21 @@ title = 'Alberto Escobar'
 theme = 'terminal'
 
 [languages.en.params.logo]
-  logoText = '<ALBERTO ESCOBAR>'
+  logoText = "<ALBERTO ESCOBAR>"
   logoHomeLink = '/'
 
 [params]
   showMenuItems = 3          # how many show before collapsing into a "more" menu
+  favicon = "/favicon.png"
+  fullWidthTheme = false
+  centerTheme = false
 
 [languages.en.menu]
   [[languages.en.menu.main]]
     identifier = "text"
     name = "Text"
     url = "/posts/"
+    weight = 0
   [[languages.en.menu.main]]
     identifier = "work"
     name = "Work"

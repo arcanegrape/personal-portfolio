@@ -1,0 +1,20 @@
+/* Fira Code: https://github.com/tonsky/FiraCode */
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+
+:root {
+  --background: #1d2021;
+  --foreground: #ebdbb2;
+  --accent: #35d939;
+  --radius: 0;
+  --font-size: 1rem;
+  --line-height: 1.54em;
+}
+
+.logo.custom-logo {
+    font-family: 'Rubik Mono One', monospace;
+    font-weight: 400;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 0.9;
+}
+
