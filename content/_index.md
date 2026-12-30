@@ -14,11 +14,6 @@ I am a cyber physical systems security professional with experience in the manuf
 - Embedded systems and reverse engineering
 - Systems design and automation
 
-## Writeups
+# Writeups
 
-Take a look of my projects and technical writeups here.
-
-- How I made this website
-
-
-
+Take a look of my projects and technical writeups here:
